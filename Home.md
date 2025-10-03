@@ -1,0 +1,1 @@
+[for the detailed descriptions](https://yjung93.github.io/)
